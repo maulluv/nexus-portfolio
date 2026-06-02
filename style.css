@@ -1,0 +1,104 @@
+body {
+    font-family: "Syne", sans-serif;
+    font-weight: 400;
+    background-color: black;
+    color: white;
+}
+
+.container {
+    max-width: 1240px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+.header-top .container {
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.logo {
+    font-size: 50px;
+    line-height: 60px;
+
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    line-height: 30px;
+    font-weight: 500;
+}
+
+.nav-menu a {
+    display: inline-block;
+    padding: 15px 32px;
+    border-radius: 100px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-menu a:hover {
+    box-shadow: 0 0 0 1px white;
+}
+
+.next-get .container {
+    background-color: #1A1A1A;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.time-geo {
+    display: flex;
+    justify-content: space-between;
+    margin: 102px 62px 80px 59px;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 700;
+}
+
+.next-content {
+    margin-left: 59px;
+    margin-bottom: 78px;
+}
+
+.next-tittle {
+    font-weight: 700;
+    font-size: 100px;
+    line-height: 120px;
+    margin-bottom: 30px;
+}
+
+.next-text {
+    width: 928px;
+    font-size: 22px;
+    line-height: 30px;
+    margin-bottom: 110px;
+}
+
+.next-button {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 334px;
+    height: 74px;
+    border-radius: 50px;
+    background: linear-gradient(90deg, rgba(1, 71, 255, 1), rgba(1, 71, 255, 0));
+    column-gap: 20px;
+    font-size: 25px;
+    line-height: 30px;
+}
+
+.next-photo {
+    position: absolute;
+    top: 333px;
+    right: 110px;
+    /* transform: rotate(75deg); */
+}
